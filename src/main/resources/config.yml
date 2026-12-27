@@ -1,0 +1,74 @@
+config-version: 3
+menu-title: "§5§l✦ Торговец ✦"
+size: 54
+
+currencies:
+  iron:
+    slot: 1
+    material: IRON_INGOT
+    name: "§fЖелезо для покупки снизу"
+  glowstone:
+    slot: 3
+    material: GLOWSTONE_DUST
+    name: "§eСветокамень для покупки снизу"
+  diamond:
+    slot: 5
+    material: DIAMOND
+    name: "§bАлмаз для покупки снизу"
+  netherite:
+    slot: 7
+    material: NETHERITE_INGOT
+    name: "§5Незерит для покупки снизу"
+
+products:
+  # Одинаковый ассортимент и одинаковое количество для железа,
+  # светокамня и алмазов. Меняется только цена.
+
+  # Паутина — 3 шт.
+  - {slot: 10, currency: iron, cost: 48, material: COBWEB, amount: 3, name: "§fПаутина"}
+  - {slot: 12, currency: glowstone, cost: 32, material: COBWEB, amount: 3, name: "§fПаутина"}
+  - {slot: 14, currency: diamond, cost: 8, material: COBWEB, amount: 3, name: "§fПаутина"}
+
+  # Кварц — 8 шт.
+  - {slot: 19, currency: iron, cost: 32, material: WIND_CHARGE, amount: 8, name: "§fЗаряд ветра"}
+  - {slot: 21, currency: glowstone, cost: 24, material: WIND_CHARGE, amount: 8, name: "§fЗаряд ветра"}
+  - {slot: 23, currency: diamond, cost: 6, material: WIND_CHARGE, amount: 8, name: "§fЗаряд ветра"}
+
+  # Зельеварка — строго 1 шт.
+  - {slot: 28, currency: iron, cost: 64, material: BREWING_STAND, amount: 1, name: "§dЗельеварка"}
+  - {slot: 30, currency: glowstone, cost: 40, material: BREWING_STAND, amount: 1, name: "§dЗельеварка"}
+  - {slot: 32, currency: diamond, cost: 10, material: BREWING_STAND, amount: 1, name: "§dЗельеварка"}
+
+  # Порох — 16 шт.
+  - {slot: 37, currency: iron, cost: 40, material: GUNPOWDER, amount: 16, name: "§7Порох"}
+  - {slot: 39, currency: glowstone, cost: 28, material: GUNPOWDER, amount: 16, name: "§7Порох"}
+  - {slot: 41, currency: diamond, cost: 8, material: GUNPOWDER, amount: 16, name: "§7Порох"}
+
+  # Золотое яблоко — 1 шт.
+  - {slot: 46, currency: iron, cost: 64, material: GOLDEN_APPLE, amount: 1, name: "§6Золотое яблоко"}
+  - {slot: 48, currency: glowstone, cost: 48, material: GOLDEN_APPLE, amount: 1, name: "§6Золотое яблоко"}
+  - {slot: 50, currency: diamond, cost: 12, material: GOLDEN_APPLE, amount: 1, name: "§6Золотое яблоко"}
+
+  # Отдельные товары за незерит — жетоны управления водой
+  - slot: 25
+    currency: netherite
+    cost: 13
+    material: TURTLE_SCUTE
+    amount: 1
+    name: "§a§l+1 ур воды"
+    lore: ["§7ПКМ, чтобы поднять уровень воды на 1 блок"]
+    enchanted: true
+  - slot: 34
+    currency: netherite
+    cost: 13
+    material: FERMENTED_SPIDER_EYE
+    amount: 1
+    name: "§c§l-1 ур воды"
+    lore: ["§7ПКМ, чтобы опустить уровень воды на 1 блок"]
+    enchanted: true
+
+messages:
+  no-money: "§cНедостаточно ресурсов для покупки!"
+  no-space: "§cОсвободи место в инвентаре!"
+  bought: "§aПокупка успешна: §f%item%"
+  player-only: "§cЭта команда доступна только игроку."

@@ -1,0 +1,13 @@
+name: RisingWaterTrader
+version: 1.3.0
+main: ru.risingwater.RisingWaterPlugin
+api-version: '1.21'
+commands:
+  trader: {description: Открыть торговца, usage: /trader, permission: trader.use}
+  waterup: {description: Поднять воду, usage: /waterup <блоки>, permission: risingwater.admin}
+  waterdown: {description: Опустить воду, usage: /waterdown <блоки>, permission: risingwater.admin}
+  waterreset: {description: Сбросить воду, usage: /waterreset, permission: risingwater.admin}
+  waterclean: {description: Убрать старую воду, usage: /waterclean <Y> confirm, permission: risingwater.admin}
+permissions:
+  trader.use: {default: true}
+  risingwater.admin: {default: op}
